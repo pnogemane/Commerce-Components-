@@ -1,0 +1,6 @@
+{
+  "name": "CommerceComponents Offline Exporter",
+  "description": "Front-end offline UI factory for inspecting commerce components and preparing offline bundle export configurations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

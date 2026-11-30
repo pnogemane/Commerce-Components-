@@ -1,0 +1,27 @@
+# Dependencies & build output
+node_modules/
+build/
+dist/
+coverage/
+
+# Environment & credential files
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.credentials
+secrets.*
+
+# Logs & OS artifacts
+*.log
+npm-debug.log*
+.DS_Store
+
+# Editor folders
+.vscode/
+.idea/
+
+# Exported archives
+*.zip
